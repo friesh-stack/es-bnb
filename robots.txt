@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://es-bnb.com/sitemap.xml
